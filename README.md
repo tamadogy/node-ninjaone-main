@@ -1,6 +1,3 @@
-# @asachs01/node-ninjaone
-
-Comprehensive, fully-typed Node.js/TypeScript library for the NinjaOne/NinjaRMM API.
 
 ## Features
 
@@ -317,27 +314,6 @@ try {
 }
 ```
 
-## TypeScript Support
-
-All types are exported for use in your TypeScript projects:
-
-```typescript
-import type {
-  Organization,
-  OrganizationCreateData,
-  Device,
-  DeviceStatus,
-  DeviceNodeClass,
-  Alert,
-  AlertSeverity,
-  Ticket,
-  TicketStatus,
-  TicketPriority,
-  Webhook,
-  WebhookActivityType,
-} from '@asachs01/node-ninjaone';
-```
-
 ## Rate Limit Status
 
 You can check the current rate limit status:
@@ -352,6 +328,3 @@ console.log(`Current rate: ${status.rate * 100}%`);
 
 Apache-2.0
 
-## Author
-
-Aaron Sachs
